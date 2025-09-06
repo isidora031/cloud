@@ -1,0 +1,88 @@
+/*
+Theme Name: Furniture Mart
+Theme URI: https://www.buywpthemes.net/products/free-furniture-wordpress-theme/
+Author: Peccular
+Author URI: https://www.buywpthemes.net/
+Description: Furniture Mart WordPress Theme has been designed to provide an online platform exclusively for furniture manufacturers, furniture wholesalers, or furniture retailers in search of an online marketplace to showcase or display their standard, designer, industrial Furniture items. The theme is apt whether you own boutique, furniture chain store, furniture emporium, furniture shop, furniture market, furniture thrift store, furniture mini-store, furniture online, furniture exchange shop, furniture mall or superstore, marketplace for furniture, furniture outlet, or furniture showroom. Furniture Mart WordPress Theme works well for first timers who’ve never attempted to sell online before however they want to explore the medium and establish themselves online to improve their reach and revenue. Besides, it works equally well for those familiar with online world and want to use our theme to improve their promotional activities or marketability. The theme designed by our team of experts is loaded with advantages, conveniences, and benefits. It is quick to download, won’t take over a few minutes; quicker to install, and if you have images and content ready, with help of the easy to use dashboard you will upload everything and make it live within hours of having downloaded Furniture Mart WordPress Theme. The theme syncs will with thinking of potential audience visiting the site because the layout and navigation has been created after studying psyche of the buyers and visitor (potential customer). Furniture Mart WordPress Theme is responsive and will offer a clean view whether it is viewed on mobile screen or any other. Since majority of the activities these days are happening online, our designers have been extremely focused while combining aesthetics and functionalities. For all the furniture manufacturers and sellers Furniture Mart WordPress Theme will prove to be a great support for you, opening avenues for wider community connect and sale! 
+Version: 0.1.9
+Tested up to: 5.8
+Requires PHP: 5.6
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: furniture-mart
+Slug: furniture-mart
+Tags: one-column, two-columns, left-sidebar, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu, featured-image-header, featured-images, footer-widgets, full-width-template, theme-options, threaded-comments, translation-ready, blog, grid-layout, portfolio, photography
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+
+.pl-0{padding-left:0;  }
+.m-rl{margin-right: 0;margin-left: 0}
+
+
+/*******end********/
+.blog-area .blog-img{
+    -webkit-mask-image: url(assets/images/blog_m.png);
+    mask-image: url(assets/images/blog_m.png);
+    -webkit-mask-position: center center;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: 100%;
+    mask-size: 100%;
+    width: 100%;
+    height: 100%;
+}
+.recentcomments a {
+    display: inline-block !important;
+    padding-left: 18px !important;
+    margin: 0 !important;
+}
+.footer-area {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    z-index: 1;
+    padding:4em 0 0em 0;
+    overflow: hidden;
+    background: #2D2B2B;
+}
+
+/* Animation */
+
+.parallax > use {
+  animation: move-forever 25s cubic-bezier(.55,.5,.45,.5)     infinite;
+}
+.parallax > use:nth-child(1) {
+  animation-delay: -2s;
+  animation-duration: 7s;
+}
+.parallax > use:nth-child(2) {
+  animation-delay: -3s;
+  animation-duration: 10s;
+}
+.parallax > use:nth-child(3) {
+  animation-delay: -4s;
+  animation-duration: 13s;
+}
+.parallax > use:nth-child(4) {
+  animation-delay: -5s;
+  animation-duration: 20s;
+}
+@keyframes move-forever {
+  0% {
+   transform: translate3d(-90px,0,0);
+  }
+  100% { 
+    transform: translate3d(85px,0,0);
+  }
+}
+
+
+
+
+
+
+
+
+

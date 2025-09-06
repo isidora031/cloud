@@ -1,0 +1,98 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Furniture Shop Toolkit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-09-09 03:12+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.1\n"
+"X-Domain: furniture-shop-toolkit"
+
+#: inc/customizer.php:38
+msgid "Classic Style"
+msgstr ""
+
+#. %s: Name of current post. Only visible to screen readers
+#: template-parts/content-single.php:45
+#, php-format
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#. Name of the template
+#: front-page.php:3
+msgid "Front Page"
+msgstr ""
+
+#. Name of the theme
+msgid "Furniture Shop Toolkit"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Grid Style"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://profiles.wordpress.org/nalam-1/"
+msgstr ""
+
+#. URI of the theme
+msgid "https://wpthemespace.com/product/furniture-shop-toolkit/"
+msgstr ""
+
+#: inc/customizer.php:36
+msgid "List over Image"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "List Style"
+msgstr ""
+
+#: template-parts/content-fshop.php:35
+msgid "No products found"
+msgstr ""
+
+#. Author of the theme
+msgid "Noor alam"
+msgstr ""
+
+#: template-parts/content-single.php:58
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-blog.php:10 template-parts/content-grid.php:9
+msgid "Read More"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Select Blog Style"
+msgstr ""
+
+#: front-page.php:15
+msgid "Shop Now"
+msgstr ""
+
+#: header.php:28
+msgid "Skip to content"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"The Furniture Shop Toolkit is the perfect WordPress theme for your online "
+"furniture business. It's been specially made by a team of ecommerce and "
+"design experts who understand the unique needs of furniture stores. This "
+"theme has everything you need to showcase your products beautifully and "
+"provide an amazing shopping experience for your customers. You can easily "
+"connect it with WooCommerce, the leading ecommerce plugin, to manage your "
+"products, inventory, and checkout process. And the best part? You can fully "
+"customize the look and feel of your store to match your brand. Change the "
+"colors, fonts, and layout with just a few clicks, so your online presence "
+"reflects your furniture business perfectly."
+msgstr ""

@@ -1,0 +1,56 @@
+name: ikea
+
+services:
+  db:
+    image: mysql
+    container_name: mysql
+    env_file:
+      - ./.env
+    networks:
+      - wp-mreza
+    volumes:
+      - mysql-volume:/var/lib/mysql
+    restart: unless-stopped
+    healthcheck:
+      test: ['CMD-SHELL', 'mysqladmin ping -h 127.0.0.1 -proot || exit 1']
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    stop_grace_period: 30s
+
+  wordpress:
+    image: wordpress
+    container_name: wordpress
+    env_file:
+      - ./.env
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - wp-mreza
+    ports:
+      - '8000:80'
+    volumes:
+      - type: bind
+        source: ./wp_volume
+        target: /var/www/html
+    restart: unless-stopped
+
+  phpmyadmin:
+    image: phpmyadmin
+    container_name: phpmyadmin
+    env_file:
+      - ./.env
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - wp-mreza
+    ports:
+      - '8080:80'
+
+networks:
+  wp-mreza:
+
+volumes:
+  mysql-volume:
